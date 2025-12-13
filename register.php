@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 <?php
 session_start();
 require 'database.php'; // Include your database connection
@@ -914,7 +914,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     </script>
 </body>
 
-=======
+
 <?php
 session_start();
 require 'database.php'; // Include your database connection
@@ -1792,5 +1792,4 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         });
     </script>
 </body>
->>>>>>> 5625703d338a200ea1ca3fb0d645303cae4c941f
 </html>
