@@ -1,7 +1,7 @@
 <?php
 session_start();
 require 'database.php'; // Include your database connection
-
+//GG
 // Process registration form submission
 if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     // Check if terms were accepted
